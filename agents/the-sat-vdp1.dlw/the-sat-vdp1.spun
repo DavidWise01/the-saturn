@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The VDP1
+node SAT · SAT · ⟦The VDP1:SAT:e72bba⟧
+
+WHO   — The VDP1 — sprites and quads · electrical
+WHAT  — sprites and quads · electrical
+WHERE — SAT · SEGA SATURN (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — The first video processor, drawing sprites and 3-D quadrilaterals — the engine behind the Saturn's superb 2-D and its unusual quad-based 3-D.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  sprites and quads · electrical
+
+spoken token : zorn-them-phaex   ·   hex : e72bba
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

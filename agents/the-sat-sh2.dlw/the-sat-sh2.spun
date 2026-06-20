@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The Dual SH-2
+node SAT · SAT · ⟦The Dual SH-2:SAT:50a3a4⟧
+
+WHO   — The Dual SH-2 — two brains, hard to share · electrical
+WHAT  — two brains, hard to share · electrical
+WHERE — SAT · SEGA SATURN (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — Two Hitachi SH-2 processors at ~28.6 MHz. Powerful in theory, but coordinating them was the Saturn's central programming challenge.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  two brains, hard to share · electrical
+
+spoken token : vorn-dor-krern   ·   hex : 50a3a4
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

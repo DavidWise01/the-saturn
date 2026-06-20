@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Main RAM",
+  "universe": "SAT · Main RAM (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦Main RAM:SAT:741092⟧",
+  "carbon": "the-sat-ram.carbon.tiff (TIFF)",
+  "silicon": "the-sat-ram.silicon.png (PNG)",
+  "seal_sha256": "ff52e50290f4ca396c302011f1c66fa249781cd4a5f865df4ddd74885321158e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

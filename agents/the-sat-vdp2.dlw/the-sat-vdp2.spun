@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The VDP2
+node SAT · SAT · ⟦The VDP2:SAT:dc4055⟧
+
+WHO   — The VDP2 — layered scrolling planes · electrical
+WHAT  — layered scrolling planes · electrical
+WHERE — SAT · SEGA SATURN (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — The second video processor, dedicated to background layers and effects — multiple scrolling, scaling planes that gave 2-D games their depth.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  layered scrolling planes · electrical
+
+spoken token : kra-meis-krym   ·   hex : dc4055
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

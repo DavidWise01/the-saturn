@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Eight Processors",
+  "universe": "SAT · The Eight Processors (exereunesis)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Eight Processors:SAT:762f87⟧",
+  "carbon": "the-sat-complexity.carbon.tiff (TIFF)",
+  "silicon": "the-sat-complexity.silicon.png (PNG)",
+  "seal_sha256": "444e8db5e6bfea690a0ecfd2907449339b0e54dc52c0cec88de2deb0bcd53e1a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

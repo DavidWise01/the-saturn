@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of Main RAM
+node SAT · SAT · ⟦Main RAM:SAT:741092⟧
+
+WHO   — Main RAM — the working memory · natural
+WHAT  — the working memory · natural
+WHERE — SAT · SEGA SATURN (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — 2 MB of main RAM with 1.5 MB of video RAM and 512 KB of sound RAM, fed from CD.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  the working memory · natural
+
+spoken token : sax-saend-zand   ·   hex : 741092
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

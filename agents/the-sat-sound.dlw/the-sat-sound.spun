@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The Sound System
+node SAT · SAT · ⟦The Sound System:SAT:3f0045⟧
+
+WHO   — The Sound System — a CPU just for sound · natural
+WHAT  — a CPU just for sound · natural
+WHERE — SAT · SEGA SATURN (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — A Motorola 68EC000 paired with a Yamaha DSP driving 32 channels — effectively a dedicated sound computer.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  a CPU just for sound · natural
+
+spoken token : grax-keix-me   ·   hex : 3f0045
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

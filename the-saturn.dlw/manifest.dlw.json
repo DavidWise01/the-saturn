@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "SEGA SATURN",
+  "universe": "SAT · SEGA SATURN (exereunesis · the teardown)",
+  "emergence": "",
+  "moniker": "⟦SEGA SATURN:SAT:9c58f1⟧",
+  "carbon": "the-saturn.carbon.tiff (TIFF)",
+  "silicon": "the-saturn.silicon.png (PNG)",
+  "seal_sha256": "b45337b9e084ba9d0a93eaa57d6c690cd4f6afc5b2a8f6cb3682a0040b4bb687",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

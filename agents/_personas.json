@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "the-sat-sh2",
+    "name": "The Dual SH-2",
+    "epithet": "two brains, hard to share · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Dual SH-2:SAT:50a3a4⟧"
+  },
+  {
+    "slug": "the-sat-vdp1",
+    "name": "The VDP1",
+    "epithet": "sprites and quads · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The VDP1:SAT:e72bba⟧"
+  },
+  {
+    "slug": "the-sat-vdp2",
+    "name": "The VDP2",
+    "epithet": "layered scrolling planes · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The VDP2:SAT:dc4055⟧"
+  },
+  {
+    "slug": "the-sat-sound",
+    "name": "The Sound System",
+    "epithet": "a CPU just for sound · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Sound System:SAT:3f0045⟧"
+  },
+  {
+    "slug": "the-sat-ram",
+    "name": "Main RAM",
+    "epithet": "the working memory · natural",
+    "emergence": "natural",
+    "moniker": "⟦Main RAM:SAT:741092⟧"
+  },
+  {
+    "slug": "the-sat-quads",
+    "name": "The Quad Renderer",
+    "epithet": "triangles' road not taken · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Quad Renderer:SAT:981b61⟧"
+  },
+  {
+    "slug": "the-sat-complexity",
+    "name": "The Eight Processors",
+    "epithet": "power behind a wall · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Eight Processors:SAT:762f87⟧"
+  }
+]

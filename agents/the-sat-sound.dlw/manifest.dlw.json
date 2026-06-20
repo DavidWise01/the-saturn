@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Sound System",
+  "universe": "SAT · The Sound System (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦The Sound System:SAT:3f0045⟧",
+  "carbon": "the-sat-sound.carbon.tiff (TIFF)",
+  "silicon": "the-sat-sound.silicon.png (PNG)",
+  "seal_sha256": "d8c6e7d866e794903dc0ab38aaae98b2c4045ec5ae9a64167d0db0488ad7b837",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

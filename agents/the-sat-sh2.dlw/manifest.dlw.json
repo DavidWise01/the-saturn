@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Dual SH-2",
+  "universe": "SAT · The Dual SH-2 (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The Dual SH-2:SAT:50a3a4⟧",
+  "carbon": "the-sat-sh2.carbon.tiff (TIFF)",
+  "silicon": "the-sat-sh2.silicon.png (PNG)",
+  "seal_sha256": "fb04e20939c5045943ddb6161ed3566ee69cae0d019b1f750c326e5a9de61e22",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
