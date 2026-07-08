@@ -4,6 +4,6 @@ slug  : the-saturn
 seal  : b45337b9e084ba9d0a93eaa57d6c690cd4f6afc5b2a8f6cb3682a0040b4bb687
 prev  : 31386c00584ccbea2e27511decf46a6b017bc6bb1a188f5839cfe815ebdd4e95
 link  : 5c603150278a3cfa733bdd41554ea37aebe47f4abb9738e149bdaa9ca8b3f790
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
