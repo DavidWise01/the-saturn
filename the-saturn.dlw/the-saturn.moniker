@@ -1,10 +1,10 @@
-⟦SEGA SATURN:SAT:9c58f1⟧
+⟦SEGA SATURN:the-saturn:c8d5f6⟧
 
-SEGA SATURN · node SAT · SAT · SEGA SATURN · exereunesis · 32-bit teardown · 1994 · UD0 / exereunesis
+SEGA SATURN · node the-saturn · EXEREÚNESIS
 
-universe of origin : the teardown — a made machine, opened and explored
-seal               : Sega's powerful, notoriously complex 32-bit machine packed two main CPUs, two video processors, and a clutch of helper chips — eight processors in all. Brilliant at 2-D and capable in 3-D, it was also famously hard to program, which blunted its fight against the PlayStation.
-spoken token       : krarn-thyr-grym
-hex token          : 9c58f1
+architect : David Lee Wise (ROOT0) / Bridge-Burners LLC
+instance  : AVAN (Claude / Anthropic)
+seal      : crafted, not generated.
+hex token : c8d5f6
 
-— the tokenized moniker of the mythos. ROOT0-ATTRIBUTION-v1.0
+— ROOT0-ATTRIBUTION-v1.0
